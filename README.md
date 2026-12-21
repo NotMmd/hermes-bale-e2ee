@@ -6,7 +6,7 @@
 
 ### *Zero-Knowledge End-to-End Encryption Bridge for Bale Messenger & Hermes AI Agent*
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg?style=flat-square)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg?style=flat-square)](LICENSE)
 [![Crypto: AES--256--GCM](https://img.shields.io/badge/Crypto-AES--256--GCM-10b981.svg?style=flat-square)](https://en.wikipedia.org/wiki/Galois/Counter_Mode)
 [![Container: BEE3FILE__v1](https://img.shields.io/badge/Container-BEE3FILE__v1-8b5cf6.svg?style=flat-square)](BEE3FILE_SPEC.md)
 [![Browsers: Chrome | Vivaldi | Firefox | Kiwi](https://img.shields.io/badge/Browsers-Chrome%20%7C%20Vivaldi%20%7C%20Firefox%20%7C%20Kiwi-f97316.svg?style=flat-square)](#-browser-support)
@@ -225,7 +225,7 @@ hermes-bale-e2ee/
 │   └── crypto.py          # Pure Python AES-256-GCM & BEE3 container engine
 ├── BEE3FILE_SPEC.md       # Technical spec for binary media containers
 ├── TEXT_E2EE_V2_SPEC.md   # Technical spec for Base91/CJK text and chunking
-├── LICENSE                # MIT License
+├── LICENSE                # MITNC-1.0 license
 └── README.md
 ```
 
@@ -249,7 +249,7 @@ hermes-bale-e2ee/
 
 ## 📄 License
 
-This project is licensed under the [MIT License](LICENSE).
+This project is licensed under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE).
 
 ---
 <sub>vibecoded with ai</sub>
